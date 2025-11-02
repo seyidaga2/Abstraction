@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\abstraction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\abstraction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\interfaces\\iperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\interfaces\\iperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|c:\\users\\seyid\\onedrive\\desktop\\codeacademy\\abstraction\\abstraction\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE30CB73-12F8-4F12-B19C-025941087F6F}|Abstraction\\Abstraction.csproj|solutionrelative:abstraction\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Abstraction\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\Student.cs",
+              "RelativeToolTip": "Abstraction\\Models\\Student.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:12:22.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "Abstraction\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\Group.cs",
+              "RelativeToolTip": "Abstraction\\Models\\Group.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wBIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:12:13.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPerson.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Interfaces\\IPerson.cs",
+              "RelativeDocumentMoniker": "Abstraction\\Interfaces\\IPerson.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Interfaces\\IPerson.cs",
+              "RelativeToolTip": "Abstraction\\Interfaces\\IPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:11:53.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Abstraction",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Abstraction.csproj",
+              "RelativeDocumentMoniker": "Abstraction\\Abstraction.csproj",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Abstraction.csproj",
+              "RelativeToolTip": "Abstraction\\Abstraction.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-02T08:11:24.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Abstraction\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\User.cs",
+              "RelativeToolTip": "Abstraction\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:11:19.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Abstraction\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Models\\Account.cs",
+              "RelativeToolTip": "Abstraction\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:11:13.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Program.cs",
+              "RelativeDocumentMoniker": "Abstraction\\Program.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\CodeAcademy\\Abstraction\\Abstraction\\Program.cs",
+              "RelativeToolTip": "Abstraction\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:03:52.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
